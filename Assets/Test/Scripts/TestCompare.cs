@@ -5,6 +5,7 @@ using UnityEngine;
 
 namespace Test
 {
+    /// <summary>测试对象比较</summary>
     public class TestCompare : MonoBehaviour
     {
         void Start()
